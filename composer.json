@@ -7,7 +7,7 @@
     "standards",
     "coding standard"
   ],
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "license": "MPL-2.0",
   "homepage": "https://evosoft.cz",
   "authors": [
